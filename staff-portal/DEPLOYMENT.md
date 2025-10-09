@@ -37,7 +37,12 @@ npm run build
 
 ## Deployment Options
 
-### 1. Static File Hosting (Netlify, Vercel, etc.)
+### 1. Vercel Deployment (Recommended)
+- Use the `vercel-build` script to handle permission issues
+- Configure environment variables in Vercel dashboard
+- See `VERCEL-DEPLOYMENT.md` for detailed instructions
+
+### 2. Static File Hosting (Netlify, etc.)
 - Upload the `build` folder contents to your hosting provider
 - Configure redirects for React Router (see _redirects file)
 
