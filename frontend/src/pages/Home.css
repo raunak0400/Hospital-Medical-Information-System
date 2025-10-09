@@ -1,0 +1,1035 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+
+:root {
+    --green: #16a085;
+    --black: #444;
+    --light-color: #777;
+    --box-shadow: .5rem .5rem 0 rgba(22, 160, 133, .2);
+    --text-shadow: .4rem .4rem 0 rgba(0, 0, 0, .2);
+    --border: .2rem solid var(--green);
+}
+
+html {
+    font-size: 62.9%;
+    scroll-padding-top: 7rem;
+}
+
+section {
+    padding: 2rem 9%;
+}
+
+section:nth-child(even) {
+    background: #f5f5f5;
+}
+
+.heading {
+    text-align: center;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    text-shadow: var(--text-shadow);
+    text-transform: uppercase;
+    color: var(--black);
+    font-size: 5rem;
+    line-height: .4rem;
+}
+
+.heading span {
+    text-transform: uppercase;
+    color: var(--green);
+}
+
+.header {
+    z-index: 1000;
+    padding: 2rem 9%;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .1);
+    background: #fff;
+}
+
+.header .logo {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      text-decoration: none;
+    color: var(--black);
+    font-size: 2rem;
+}
+
+.header .logo i {
+    color: var(--green);
+}
+
+.header .nav a {
+    text-decoration: none;
+    color: var(--light-color);
+    font-size: 1.7rem;
+    margin-left: 2rem;
+}
+
+.header .nav a:hover {
+    color: var(--green);
+}
+
+#menubtn {
+
+    font-size: 2rem;
+    border-radius: 0.5rem;
+    padding: 1rem 2rem;
+    background: #eee;
+    cursor: pointer;
+    color: #16a085;
+    display: none;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 10rem;
+}
+.home .img img{
+   
+    width: 100%;
+    flex: 1 1 45rem;
+}
+.home .container{
+    flex: 1 1 45rem;
+}
+
+.home .container h3 {
+    font-size: 4.5rem;
+    color: var(--green);
+    line-height: 1.8;
+    
+}
+
+.home .container p {
+    font-size: 1.7rem;
+    color: var(--light-color);
+    line-height: 1.8;
+    padding: 1rem 0;
+}
+
+.btn {
+    display: inline-block;
+    cursor: pointer;
+    margin-top: 1rem;
+    padding: .5rem;
+    padding-left: 1rem;
+    border: var(--border);
+    box-shadow: var(--box-shadow);
+    border-radius: .5rem;
+    color: var(--green);
+    font-size: 1.7rem;
+}
+
+.btn span {
+    padding: .7rem 1.5rem;
+    border-radius: .5rem;
+    background: var(--green);
+    color: #fff;
+    margin-left: .5rem;
+}
+
+.btn:hover {
+    background: var(--green);
+    color: #fff;
+}
+
+.btn:hover span {
+    color: var(--green);
+    background: #fff;
+    margin-left: 1rem;
+}
+
+.icons-container {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    padding-bottom: 5rem;
+}
+
+.icons-container .icons {
+    border: var(--border);
+    box-shadow: var(--box-shadow);
+    border-radius: .5rem;
+    text-align: center;
+    padding: 2.5rem;
+}
+
+.icons-container .icons i {
+    font-size: 4.5rem;
+    color: var(--green);
+    padding-bottom: 5rem;
+}
+
+.icons-container .icons h3 {
+    font-size: 4.5rem;
+    color: var(--black);
+    padding-bottom: 5rem 0;
+    
+}
+
+.icons-container .icons p {
+    font-size: 1.7rem;
+    color: var(--light-color);
+
+}
+
+.service .box-container {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(27rem, 1fr));
+    padding: 5rem;
+
+}
+
+.service .box-container .box {
+    background: #fff;
+    border-radius: .5rem;
+    box-shadow: var(--box-shadow);
+    border: var(--border);
+    padding: 2.5rem;
+}
+
+.service .box-container .box i {
+    color: var(--green);
+    font-size: 5rem;
+    padding-bottom: .5rem;
+}
+
+.service .box-container .box h3 {
+    /* color: var(--green); */
+    color:var(--black);
+    font-size: 2.5rem;
+    padding: 1rem 0;
+}
+
+.service .box-container .box p {
+    color: var(--light-color);
+    font-size: 1.5rem;
+    line-height: 2;
+}
+
+.about .row {
+    padding: 3rem;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.about .row .img {
+    margin: 2rem;
+    border: var(--border);
+    flex: 1 1 45rem;
+}
+
+.about .row .img img {
+    width: 100%;
+}
+
+.about .row .content {
+    padding: 3rem;
+    flex: 1 1 45rem;
+}
+
+.about .row .content h3 {
+    color: var(--black);
+  
+    font-size: 4rem;
+    line-height: 1.8;
+}
+
+.about .row .content p {
+    color: var(--light-color);
+    padding: 1rem 0;
+    font-size: 1.5rem;
+    line-height: 1.8;
+}
+
+.doctor .box-container {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(27rem, 1fr));
+    padding: 5rem;
+}
+
+.doctor .box-container .box {
+    text-align: center;
+    background: #fff;
+    border-radius: .5rem;
+    box-shadow: var(--box-shadow);
+    border: var(--border);
+    border: .2rem solid var(--light-color);
+    padding: 2.5rem;
+}
+
+.doctor .box-container .box img {
+  
+    height: 20rem;
+    border: var(--border);
+    border-radius: .5rem;
+    margin: auto;
+     /* margin-top: 1rem;
+    margin-bottom: 1rem; */
+}
+
+.doctor .box-container .box h3{
+    color: var(--black);
+    font-size:2.5rem ;
+}
+.doctor .box-container .box span{
+    color: var(--green);
+    font-size:1.5rem ;
+}
+.doctor .box-container .box .share{
+   padding-top: 2rem;
+}
+.doctor .box-container .box .share a{
+   height: 5rem;
+   width: 5rem;
+   line-height: 4.5rem;
+   font-size: 2rem;
+   color: var(--green);
+   border-radius: .5rem;
+   border: var(--border);
+   margin: .3rem;
+}
+.doctor .box-container .box .share a:hover{
+    background:var(--green) ;
+    color: #fff;
+}
+  .book .row{
+    padding: 4rem;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:2rem
+  }
+  .book .row .img{
+   margin: 2rem;
+    border: var(--border);
+    flex: 1 1 45rem;
+  }
+  .book .row .img img{
+    width: 100%;
+  }
+  .book .row form{
+    flex: 1 1 45rem;
+    background: #fff;
+    border: var(--border);
+    box-shadow: var(--box-shadow);
+    text-align: center;
+    padding: 2rem;
+    border-radius: .5rem;
+  }
+  .book .row form h3{
+    columns: var(--black);
+    padding-bottom: 1rem;
+    font-size: 3rem;
+  }
+.book .row form .box{
+  padding: 1.5rem;
+    width: 100%;
+    margin: .7rem 0;
+    border-radius: .5rem;
+    border:var(--border);
+    font-size: 1.6rem;
+    color: var(--black);
+    text-transform: none;
+}
+  .book .row form .btn{
+     padding: 1rem 3rem;
+  }
+
+  .footer .box-container {
+    
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+    padding: 5rem;
+}
+  .footer .box-container .box h3{
+    font-size: 2.5rem;
+    color: var(--black);
+    padding: 1rem 0;
+  }
+  .footer .box-container .box a{
+      text-decoration: none;
+    display: block;
+    font-size: 1.5rem;
+    color: var(--light-color);
+    padding:1rem 0;
+  }
+  .footer .box-container .box a i {
+padding-right: .5rem;
+color: var(--green);
+  }
+.footer .box-container .box a:hover i {
+padding-right: 3rem;
+}
+.footer .credit{
+    align-items: center;
+    padding: 1rem;
+    padding-top: 2rem;
+    margin-top: 2rem;
+    font-size: 2rem;
+    color: var(--light-color);
+    border-top: .1rem solid rgba(0, 0, 0, .1);
+}
+.footer .credit  span{
+    color: var(--green);
+}
+
+
+
+
+@media (max-width:991px) {
+    html {
+        font-size: 55%;
+    }
+}
+
+@media (max-width:768px) {
+    #menubtn {
+        display: initial;
+    }
+
+    .header .nav {
+        position: absolute;
+        top: 115%;
+        right: 2rem;
+        border-radius: .5rem;
+        box-shadow: var(--box-shadow);
+        border: var(--border);
+        width: 30rem;
+        background: #fff;
+        transform: scaleX(0);
+        opacity: 0;
+        transform-origin: top right;
+        transition: none;
+    }
+
+    .header .nav.active {
+        transform: scaleX(1);
+        opacity: 1;
+        transition: .2s ease-out;
+    }
+
+    .header .nav a {
+        font-size: 2rem;
+        display: block;
+        margin: 2.5rem;
+    }
+}
+
+@media (max-width:450px) {
+    html {
+        font-size: 50%;
+    }
+}
+
+/* Appointment Form Enhancements */
+.appointment-form {
+    position: relative;
+}
+
+/* Input Container with Floating Labels */
+.input-container {
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.placeholder-label {
+    position: absolute;
+    left: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+    font-size: 1.4rem;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    background: white;
+    padding: 0 0.5rem;
+    opacity: 0.9;
+    z-index: 1;
+    font-weight: 500;
+}
+
+.placeholder-label.focused {
+    top: 0;
+    left: 1rem;
+    font-size: 1.2rem;
+    color: var(--green);
+    opacity: 1;
+    font-weight: 500;
+}
+
+.appointment-form .box {
+    width: 100%;
+    padding: 1.5rem;
+    border: var(--border);
+    border-radius: 0.5rem;
+    font-size: 1.4rem;
+    background: white;
+    transition: all 0.3s ease;
+}
+
+.appointment-form .box:focus {
+    outline: none;
+    border-color: var(--green);
+    box-shadow: 0 0 0 0.2rem rgba(22, 160, 133, 0.25);
+}
+
+.appointment-form .box:focus + .placeholder-label {
+    top: 0;
+    left: 1rem;
+    font-size: 1.2rem;
+    color: var(--green);
+    opacity: 1;
+    font-weight: 500;
+}
+
+/* Select dropdown styling */
+.appointment-form select.box {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1.5rem;
+    padding-right: 4rem;
+}
+
+/* Date input styling */
+.appointment-form .date-input {
+    position: relative;
+    color: transparent; /* Hide the default date text initially */
+}
+
+.appointment-form .date-input::-webkit-calendar-picker-indicator {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    opacity: 0.6;
+    filter: invert(0.5);
+    z-index: 2;
+}
+
+.appointment-form .date-input::-webkit-calendar-picker-indicator:hover {
+    opacity: 1;
+}
+
+/* Show date text only when focused or has value */
+.appointment-form .date-input:focus,
+.appointment-form .date-input:not(:placeholder-shown),
+.appointment-form .date-input[value]:not([value=""]) {
+    color: var(--black);
+}
+
+/* Hide the default date placeholder text */
+.appointment-form .date-input::-webkit-datetime-edit-text {
+    color: transparent;
+}
+
+.appointment-form .date-input::-webkit-datetime-edit-month-field,
+.appointment-form .date-input::-webkit-datetime-edit-day-field,
+.appointment-form .date-input::-webkit-datetime-edit-year-field {
+    color: transparent;
+}
+
+/* Show date text when focused or has value */
+.appointment-form .date-input:focus::-webkit-datetime-edit-text,
+.appointment-form .date-input:focus::-webkit-datetime-edit-month-field,
+.appointment-form .date-input:focus::-webkit-datetime-edit-day-field,
+.appointment-form .date-input:focus::-webkit-datetime-edit-year-field,
+.appointment-form .date-input[value]:not([value=""])::-webkit-datetime-edit-text,
+.appointment-form .date-input[value]:not([value=""])::-webkit-datetime-edit-month-field,
+.appointment-form .date-input[value]:not([value=""])::-webkit-datetime-edit-day-field,
+.appointment-form .date-input[value]:not([value=""])::-webkit-datetime-edit-year-field {
+    color: var(--black);
+}
+
+
+.appointment-form .box.error {
+    border-color: #e74c3c;
+    box-shadow: 0 0 0 0.2rem rgba(231, 76, 60, 0.25);
+}
+
+.error-message {
+    display: block;
+    color: #e74c3c;
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.appointment-form .btn:disabled {
+    background: #95a5a6;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.appointment-form .btn:disabled:hover {
+    background: #95a5a6;
+    transform: none;
+}
+
+/* Success Modal Styles */
+.success-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.success-modal {
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.success-icon {
+    color: #27ae60;
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.appointment-details {
+    background: #f8f9fa;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin: 1rem 0;
+    text-align: left;
+}
+
+.appointment-details h4 {
+    color: var(--black);
+    margin-bottom: 0.5rem;
+    font-size: 1.4rem;
+}
+
+.appointment-details div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.appointment-details span:first-child {
+    color: var(--light-color);
+}
+
+.appointment-details span:last-child {
+    font-weight: 600;
+    color: var(--black);
+}
+
+/* Form Loading State */
+.appointment-form .box:disabled {
+    background: #f8f9fa;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.appointment-form .box:disabled + .placeholder-label {
+    opacity: 0.5;
+}
+
+/* Footer Enhancements */
+.footer .credit {
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid #ddd;
+    font-size: 1.4rem;
+    color: var(--light-color);
+}
+
+.footer .credit span {
+    color: var(--green);
+    font-weight: 600;
+}
+
+.footer-links {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
+
+.footer-links a {
+    color: var(--green);
+    text-decoration: none;
+    margin: 0 0.5rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--black);
+    text-decoration: underline;
+}
+
+/* Social Media Links */
+.footer .box a[target="_blank"] {
+    transition: all 0.3s ease;
+}
+
+.footer .box a[target="_blank"]:hover {
+    color: var(--green);
+    transform: translateX(5px);
+}
+
+/* Contact Links */
+.footer .box a[href^="tel:"]:hover,
+.footer .box a[href^="mailto:"]:hover {
+    color: var(--green);
+    transform: translateX(5px);
+}
+
+/* Privacy Policy and Terms of Service Pages */
+.privacy-policy,
+.terms-of-service {
+    min-height: 100vh;
+    background: #f8f9fa;
+    padding: 2rem 0;
+}
+
+.privacy-policy .container,
+.terms-of-service .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    background: white;
+    border-radius: 1rem;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    padding: 3rem;
+}
+
+.privacy-policy .header,
+.terms-of-service .header {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid var(--green);
+}
+
+.privacy-policy h1,
+.terms-of-service h1 {
+    color: var(--green);
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.privacy-policy .header p,
+.terms-of-service .header p {
+    color: var(--light-color);
+    font-size: 1.4rem;
+}
+
+.privacy-policy .content,
+.terms-of-service .content {
+    line-height: 1.8;
+}
+
+.privacy-policy section,
+.terms-of-service section {
+    margin-bottom: 2.5rem;
+}
+
+.privacy-policy h2,
+.terms-of-service h2 {
+    color: var(--black);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid var(--green);
+    padding-left: 1rem;
+}
+
+.privacy-policy p,
+.terms-of-service p {
+    color: var(--light-color);
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.privacy-policy ul,
+.terms-of-service ul {
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+}
+
+.privacy-policy li,
+.terms-of-service li {
+    color: var(--light-color);
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.privacy-policy a,
+.terms-of-service a {
+    color: var(--green);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.privacy-policy a:hover,
+.terms-of-service a:hover {
+    text-decoration: underline;
+}
+
+.footer-actions {
+    text-align: center;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid #ddd;
+}
+
+.footer-actions .btn {
+    background: var(--green);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-size: 1.4rem;
+    transition: all 0.3s ease;
+}
+
+.footer-actions .btn:hover {
+    background: #138d75;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(22, 160, 133, 0.3);
+}
+
+/* Contact Modal Styles */
+.contact-modal {
+    background: white;
+    border-radius: 20px;
+    padding: 0;
+    max-width: 700px;
+    width: 95%;
+    max-height: 90vh;
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+    position: relative;
+}
+
+.contact-modal h2 {
+    color: var(--green);
+    font-size: 2.8rem;
+    margin-bottom: 0.8rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.contact-modal p {
+    color: #666;
+    font-size: 1.5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.contact-modal .input-container {
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.contact-modal .box {
+    width: 100%;
+    padding: 1.8rem 2rem;
+    border: 2px solid #e1e8ed;
+    border-radius: 12px;
+    font-size: 1.6rem;
+    background: #fafbfc;
+    transition: all 0.3s ease;
+    color: #333;
+    font-family: inherit;
+}
+
+.contact-modal .box:focus {
+    outline: none;
+    border-color: var(--green);
+    background: white;
+    box-shadow: 0 0 0 4px rgba(22, 160, 133, 0.1);
+    transform: translateY(-2px);
+}
+
+.contact-modal .box::placeholder {
+    color: transparent;
+}
+
+.contact-modal .placeholder-label {
+    position: absolute;
+    left: 2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+    font-size: 1.6rem;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    background: #fafbfc;
+    padding: 0 0.8rem;
+    font-weight: 500;
+}
+
+.contact-modal .box:focus + .placeholder-label,
+.contact-modal .placeholder-label.focused {
+    top: 0;
+    left: 1.2rem;
+    font-size: 1.3rem;
+    color: var(--green);
+    background: white;
+    font-weight: 600;
+}
+
+.contact-modal textarea.box {
+    resize: vertical;
+    min-height: 140px;
+    padding-top: 1.8rem;
+}
+
+.contact-modal textarea.box + .placeholder-label {
+    top: 1.8rem;
+    transform: none;
+}
+
+.contact-modal textarea.box:focus + .placeholder-label,
+.contact-modal textarea.box + .placeholder-label.focused {
+    top: 0;
+    transform: translateY(-50%);
+}
+
+.contact-modal button[type="submit"] {
+    width: 100%;
+    background: linear-gradient(135deg, var(--green), #138d75);
+    color: white;
+    padding: 1.8rem 2rem;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.7rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 25px rgba(22, 160, 133, 0.3);
+}
+
+.contact-modal button[type="submit"]:hover:not(:disabled) {
+    background: linear-gradient(135deg, #138d75, var(--green));
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(22, 160, 133, 0.4);
+}
+
+.contact-modal button[type="submit"]:active:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+.contact-modal button[type="submit"]:disabled {
+    background: #bdc3c7;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Success message in contact modal */
+.contact-modal .success-icon {
+    color: var(--green);
+    font-size: 5rem;
+    margin-bottom: 2rem;
+}
+
+.contact-modal .success-message h3 {
+    color: var(--black);
+    font-size: 2.6rem;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.contact-modal .success-message p {
+    color: #666;
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+/* Modal header styling */
+.contact-modal .modal-header {
+    background: linear-gradient(135deg, #f8fffe, #e8f8f5);
+    padding: 3rem 3rem 2rem;
+    border-bottom: 1px solid #e1e8ed;
+}
+
+/* Modal body styling */
+.contact-modal .modal-body {
+    padding: 3rem;
+}
+
+/* Grid layout for form fields */
+.contact-modal .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.contact-modal .form-grid .input-container:last-child {
+    grid-column: 1 / -1;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .contact-modal {
+        width: 98%;
+        margin: 1rem;
+    }
+    
+    .contact-modal .form-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .contact-modal .modal-header,
+    .contact-modal .modal-body {
+        padding: 2rem;
+    }
+    
+    .contact-modal h2 {
+        font-size: 2.4rem;
+    }
+    
+    .contact-modal .box {
+        padding: 1.5rem;
+        font-size: 1.5rem;
+    }
+    
+    .contact-modal .placeholder-label {
+        font-size: 1.5rem;
+        left: 1.5rem;
+    }
+}
