@@ -7,8 +7,8 @@ import {
   LockClosedIcon, 
   ShieldCheckIcon,
   EyeIcon,
-  EyeSlashIcon as EyeOffIcon
-} from '@heroicons/react/24/outline';
+  EyeOffIcon
+} from '@heroicons/react/outline';
 
 const StaffLogin = () => {
   const { login, isAuthenticated, user } = useAuth();
